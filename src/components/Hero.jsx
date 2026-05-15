@@ -75,7 +75,7 @@ export default function Hero() {
         <div className="hero__image-wrapper">
           <div className="hero__image-glow"></div>
           <div className="hero__image-border">
-            <img src="/headshot.png" alt="Jerrick Austin Manuel G" className="hero__image" />
+            <img src={`${import.meta.env.BASE_URL}headshot.png`} alt="Jerrick Austin Manuel G" className="hero__image" />
           </div>
         </div>
       </div>
