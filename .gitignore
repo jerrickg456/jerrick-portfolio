@@ -22,3 +22,10 @@ dist-ssr
 *.njsproj
 *.sln
 *.sw?
+
+# Source material (web-optimised copies live in public/gallery and public/certs)
+jerr images/
+cert/
+
+# Vercel
+.vercel
