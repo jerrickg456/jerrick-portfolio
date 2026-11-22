@@ -75,7 +75,7 @@ export default function Home({ go }) {
 
         <div className="home__card">
           <ProfileCard
-            avatarUrl={img('me-portrait-card')}
+            avatarUrl={img('me-waterfall-card')}
             name={profile.name}
             title="AI/ML · Full-Stack Developer"
             handle={profile.handle}
